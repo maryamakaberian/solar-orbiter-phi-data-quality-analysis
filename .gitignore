@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Scientific observational data
+data/raw/
+*.fits
+*.fits.gz
+
+# Windows download metadata
+*:Zone.Identifier
+
+# Python cache
+__pycache__/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
